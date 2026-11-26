@@ -25,6 +25,11 @@ jobs:
         with:
           packages: platform-tools
 
+      - name: Sync Capacitor
+        run: |
+          npm ci
+          npx cap sync android
+
       - name: Build APK
         run: |
           cd android
