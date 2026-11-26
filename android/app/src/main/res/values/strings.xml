@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">جمال الفرقان</string>
+    <string name="title_activity_main">جمال الفرقان</string>
+    <string name="package_name">com.hajinaseer.jamalulfurqan</string>
+    <string name="custom_url_scheme">com.hajinaseer.jamalulfurqan</string>
+</resources>

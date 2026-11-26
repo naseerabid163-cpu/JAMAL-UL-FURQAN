@@ -1,0 +1,5 @@
+127.0.0.1 - - [26/Nov/2026 19:28:12] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 19:28:13] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 19:28:13] "GET /assets/js/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 19:28:13] code 404, message File not found
+127.0.0.1 - - [26/Nov/2026 19:28:13] "GET /favicon.ico HTTP/1.1" 404 -

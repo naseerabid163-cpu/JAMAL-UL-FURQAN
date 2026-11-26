@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#10271e">
+<title>جمال الفرقان</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="welcome" class="screen">
+  <div class="ornament">۞</div>
+  <div class="brand">جَمَالُ الْفُرْقَان</div>
+  <h2>کتاب جامع تجوید قرآن کریم</h2>
+  <p>آموزش از مبتدی تا پیشرفته</p>
+  <div class="book-icon">﷽</div>
+  <p>زبان کتاب را انتخاب کنید</p>
+  <div class="languages">
+    <button onclick="startBook('fa')">دری</button>
+    <button onclick="startBook('ps')">پښتو</button>
+  </div>
+  <small>نویسنده و گردآورنده: قاری صاحب نصیرالله عابد</small>
+  <small>۱۴۰۵ هـ ش | ۲۰۲۶ م</small>
+</div>
+
+<div id="library" class="screen hidden">
+  <header>
+    <span class="brand small">جمال الفرقان</span>
+    <button class="back" onclick="home()">⌂</button>
+  </header>
+  <h2 id="contentsTitle">فهرست کتاب</h2>
+  <p id="contentsSub">فصل مورد نظر را انتخاب کنید</p>
+  <div id="chapterList"></div>
+</div>
+
+<div id="reader" class="screen hidden">
+  <header>
+    <button class="back" onclick="showLibrary()">☰</button>
+    <span id="chapterName">مقدمه</span>
+    <button class="back" onclick="home()">⌂</button>
+  </header>
+  <main class="reader-area">
+    <div class="book">
+      <div class="page" id="page">
+        <div class="page-top">۞ جَمَالُ الْفُرْقَان ۞</div>
+        <div id="pageContent"></div>
+        <div class="page-bottom">
+          <span>قاری صاحب نصیرالله عابد</span>
+          <span id="pageNumber">۱</span>
+        </div>
+      </div>
+    </div>
+  </main>
+  <div class="controls">
+    <button onclick="previousPage()">❮</button>
+    <span id="pageCounter">۱ / ۱</span>
+    <button onclick="nextPage()">❯</button>
+  </div>
+  <div class="hint" id="swipeHint">برای ورق‌زدن، انگشت خود را به چپ یا راست بکشید</div>
+</div>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>
